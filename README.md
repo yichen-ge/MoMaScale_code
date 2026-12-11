@@ -29,6 +29,7 @@
 <p>
   <img src="https://img.shields.io/badge/Venue-AAAI%202027-blue" alt="Venue: AAAI 2027">
   <a href="https://yichen-ge.github.io/MoMaScale/"><img src="https://img.shields.io/badge/Project-Page-green" alt="Project Page"></a>
+  <a href="https://github.com/yichen-ge/MotionRender"><img src="https://img.shields.io/badge/Visualization-MotionRender-purple" alt="Visualization: MotionRender"></a>
   <img src="https://img.shields.io/badge/Paper-Coming%20Soon-lightgrey" alt="Paper: Coming Soon">
   <img src="https://img.shields.io/badge/Code-Coming%20Soon-orange" alt="Code: Coming Soon">
 </p>
@@ -44,15 +45,17 @@
 
 - **MoMaScale** has been accepted to **AAAI 2027**!
 - Our [Project Page](https://yichen-ge.github.io/MoMaScale/) is live with motion galleries and side-by-side comparisons on HumanML3D and SnapMoGen.
+- Our standalone motion visualization toolkit [MotionRender](https://github.com/yichen-ge/MotionRender) (used for the motion visualizations in the paper and project page) is now open-sourced!
 - Code and pretrained weights are under active preparation and will be released here soon.
 
 ## Release Plan
 
 - [x] Project page with generated motion gallery and comparisons ([Project Page](https://yichen-ge.github.io/MoMaScale/))
+- [x] Motion visualization & rendering toolkit ([MotionRender](https://github.com/yichen-ge/MotionRender))
 - [ ] Paper / arXiv preprint
 - [ ] Multi-scale motion tokenizer training & evaluation code (HumanML3D & SnapMoGen)
 - [ ] MoMaScale unified Transformer training & evaluation code
-- [ ] Text-to-motion generation & visualization scripts (BVH / MP4 export)
+- [ ] Text-to-motion inference
 - [ ] Pretrained checkpoints for HumanML3D and SnapMoGen
 
 ## Overview
@@ -69,6 +72,10 @@ Summary of MoMaScale quantitative results (averaged over 20 runs; `±` denotes a
 | **SnapMoGen** | 0.837 ± 0.002 | 0.926 ± 0.002 | 0.955 ± 0.001 | 14.565 ± 0.066 | 0.706 ± 0.001 *(CLIP Score ↑)* |
 
 For full baseline comparisons and video demonstrations, please visit the [Project Page](https://yichen-ge.github.io/MoMaScale/).
+
+## Visualization
+
+All motion visualizations in our paper and project page are rendered using [MotionRender](https://github.com/yichen-ge/MotionRender), a standalone motion renderer we released for **HumanML3D** and **SnapMoGen** supporting ball-stick skeletons, SMPL meshes, and video/image export.
 
 ## Citation
 
