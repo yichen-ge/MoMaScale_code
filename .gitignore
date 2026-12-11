@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.venv/
+.vscode/
+.idea/
+checkpoint_dir/
+glove/
+data/
+log/
+generation/
+*.tar
+*.pt
+*.pth
+*.zip
+*.mp4
