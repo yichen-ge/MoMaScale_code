@@ -19,9 +19,9 @@
 </p>
 
 <p>
-  <sup>1</sup> College of Artificial Intelligence, China University of Petroleum (Beijing), China &nbsp;·&nbsp;
-  <sup>2</sup> School of Computer Science and Technology, Xidian University, China &nbsp;·&nbsp;
-  <sup>3</sup> School of Artificial Intelligence and Computer Science, Jiangnan University, China
+  <sup>1</sup> China University of Petroleum (Beijing) &nbsp;·&nbsp;
+  <sup>2</sup> Xidian University &nbsp;·&nbsp;
+  <sup>3</sup> Jiangnan University
   <br>
   <sup>*</sup> Equal contribution &nbsp;·&nbsp; <sup>†</sup> Corresponding authors
 </p>
