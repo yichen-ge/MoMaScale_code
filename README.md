@@ -30,8 +30,8 @@
   <img src="https://img.shields.io/badge/Venue-AAAI%202027-blue" alt="Venue: AAAI 2027">
   <a href="https://yichen-ge.github.io/MoMaScale/"><img src="https://img.shields.io/badge/Project-Page-green" alt="Project Page"></a>
   <a href="https://github.com/yichen-ge/MotionRender"><img src="https://img.shields.io/badge/Visualization-MotionRender-purple" alt="Visualization: MotionRender"></a>
-  <img src="https://img.shields.io/badge/Paper-Coming%20Soon-lightgrey" alt="Paper: Coming Soon">
-  <img src="https://img.shields.io/badge/Code-Coming%20Soon-orange" alt="Code: Coming Soon">
+  <a href="https://yichen-ge.github.io/MoMaScale/assets/MoMaScale_AAAI2027.pdf"><img src="https://img.shields.io/badge/Paper-PDF-red" alt="Paper PDF"></a>
+  <img src="https://img.shields.io/badge/Appendix-Coming%20Soon-orange" alt="Appendix: Coming Soon">
 </p>
 
 </div>
@@ -44,6 +44,7 @@
 ## News
 
 - **MoMaScale** has been accepted to **AAAI 2027**!
+- The [Paper (PDF)](https://yichen-ge.github.io/MoMaScale/assets/MoMaScale_AAAI2027.pdf) is now available!
 - Our [Project Page](https://yichen-ge.github.io/MoMaScale/) is live with motion galleries and side-by-side comparisons on HumanML3D and SnapMoGen.
 - Our standalone motion visualization toolkit [MotionRender](https://github.com/yichen-ge/MotionRender) (used for the motion visualizations in the paper and project page) is now open-sourced!
 - Code and pretrained weights are under active preparation and will be released here soon.
@@ -52,26 +53,11 @@
 
 - [x] Project page with generated motion gallery and comparisons ([Project Page](https://yichen-ge.github.io/MoMaScale/))
 - [x] Motion visualization & rendering toolkit ([MotionRender](https://github.com/yichen-ge/MotionRender))
-- [ ] Paper / arXiv preprint
+- [x] Paper ([PDF](https://yichen-ge.github.io/MoMaScale/assets/MoMaScale_AAAI2027.pdf))
 - [ ] Multi-scale motion tokenizer training & evaluation code (HumanML3D & SnapMoGen)
 - [ ] MoMaScale unified Transformer training & evaluation code
 - [ ] Text-to-motion inference
 - [ ] Pretrained checkpoints for HumanML3D and SnapMoGen
-
-## Overview
-
-Recent text-to-motion generation methods have explored next-scale autoregression for modeling multi-scale motion dependencies and masked autoregression for refining fine-grained motion details, but these two paradigms are usually treated separately. In this work, we present a unified generative perspective and formulate both paradigms as masked autoregressive generation at the current scale conditioned on completed coarser-scale tokens. Based on this formulation, we propose **MoMaScale**, which jointly models cross-scale hierarchical dependencies and intra-scale iterative refinement through full-scale tokens from completed coarser scales and masked tokens at the current scale. A dual-role scale-wise attention mask is further introduced to regulate information flow across token roles and scales, enabling direct token-level cross-scale modeling without additional scale alignment. Experiments on standard text-to-motion benchmarks demonstrate the effectiveness of MoMaScale, which achieves the best Top-1 R-Precision (0.551) and FID (0.044) among compared methods on HumanML3D.
-
-## Main Results
-
-Summary of MoMaScale quantitative results (averaged over 20 runs; `±` denotes a 95% confidence interval):
-
-| Dataset | R-Precision Top-1 ↑ | Top-2 ↑ | Top-3 ↑ | FID ↓ | MM-Dist ↓ / CLIP Score ↑ |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **HumanML3D** | 0.551 ± 0.003 | 0.743 ± 0.002 | 0.833 ± 0.002 | 0.044 ± 0.003 | 2.767 ± 0.008 *(MM-Dist ↓)* |
-| **SnapMoGen** | 0.837 ± 0.002 | 0.926 ± 0.002 | 0.955 ± 0.001 | 14.565 ± 0.066 | 0.706 ± 0.001 *(CLIP Score ↑)* |
-
-For full baseline comparisons and video demonstrations, please visit the [Project Page](https://yichen-ge.github.io/MoMaScale/).
 
 ## Visualization
 
